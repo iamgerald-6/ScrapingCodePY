@@ -1,0 +1,45 @@
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+*.env
+*.venv
+
+# macOS system files
+.DS_Store
+
+# Logs
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VS Code settings
+.vscode/
+*.code-workspace
+
+# Environment / config files
+config.yml
+config.json
+*.ini
+*.cfg
+
+# SQLite or other local databases
+*.db
+*.sqlite3
+
+# Data folder (PDFs, scraped files, etc.)
+data/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
